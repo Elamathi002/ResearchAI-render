@@ -1,0 +1,83 @@
+:root,
+[data-theme='dark'] {
+  --bg-page: #08111f;
+  --bg-surface: #0d1929;
+  --bg-elevated: #13243a;
+  --bg-input: #091423;
+  --bg-subtle: rgba(125, 211, 252, 0.055);
+  --text-primary: #f1f7ff;
+  --text-secondary: #bccbe0;
+  --text-muted: #8fa4bd;
+  --border-subtle: rgba(148, 187, 220, 0.14);
+  --accent-primary: #5b9bff;
+  --accent-secondary: #7189f5;
+  --accent-cyan: #42c8e8;
+  --accent-coral: #7ab5f5;
+  --accent-gold: #5da7e8;
+  --accent-pink: #91b9f4;
+  --accent-green: #4fc4ce;
+  --accent-mixed: linear-gradient(120deg, #4277eb 0%, #328fe0 55%, #35b8d1 100%);
+  --accent-rainbow: linear-gradient(135deg, #5b9bff 0%, #42c8e8 55%, #7189f5 100%);
+  --shadow-card: 0 12px 34px rgba(0, 8, 24, 0.38);
+}
+
+[data-theme='light'] {
+  --bg-page: #f4f6fb;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f0f3f9;
+  --bg-input: #ffffff;
+  --bg-subtle: rgba(48, 65, 110, 0.035);
+  --text-primary: #111a30;
+  --text-secondary: #394762;
+  --text-muted: #75829a;
+  --border-subtle: rgba(54, 70, 107, 0.12);
+  --accent-primary: #315fd4;
+  --accent-secondary: #3d78d5;
+  --accent-cyan: #078fae;
+  --accent-coral: #4c80d7;
+  --accent-gold: #318fab;
+  --accent-pink: #557fc9;
+  --accent-green: #287eae;
+  --accent-mixed: linear-gradient(115deg, #315fd4 0%, #3479d7 55%, #159db8 100%);
+  --shadow-card: 0 10px 28px rgba(43, 53, 94, 0.1);
+}
+
+:root {
+  font-family: Inter, 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: var(--text-primary);
+  background: var(--bg-page);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-page);
+  color: var(--text-primary);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+a {
+  color: var(--accent-cyan);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
